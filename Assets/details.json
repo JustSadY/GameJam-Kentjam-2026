@@ -1,0 +1,249 @@
+{
+  "firstNames": [
+    "Alex",
+    "Abraham",
+    "Benjamin",
+    "Carl",
+    "Chambers",
+    "Cesar",
+    "Saul",
+    "Symon",
+    "Jason"
+  ],
+  "lastNames": [
+    "Kovacs",
+    "Vance",
+    "Coburn",
+    "Jenkins",
+    "Finch",
+    "Silva",
+    "Krauss",
+    "Petrov",
+    "Cross",
+    "Volkov"
+  ],
+  "nations": [
+    "Kolvenia Cumhuriyeti",
+    "Northen Cumhuriyeti",
+    "Tremhen Krallığı",
+    "Panian Birleşik Devletleri",
+    "Sakerhan"
+  ],
+  "normalPacks": [
+    {
+      "lines": [
+        {
+          "speaker": 0,
+          "text": "Evraklariniza bakabilir miyim lutfen?"
+        },
+        {
+          "speaker": 1,
+          "text": "Tabii, buyurun evraklarim burada."
+        },
+        {
+          "speaker": 0,
+          "text": "Tesekkurler, hemen kontrol ediyorum."
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": 1,
+          "text": "Iyi gunler memur bey."
+        },
+        {
+          "speaker": 0,
+          "text": "Iyi gunler, ziyaret amaciniz nedir?"
+        },
+        {
+          "speaker": 1,
+          "text": "Sadece birkac gunlugune turistik gezi."
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": 1,
+          "text": "Kolay gelsin, uzun surecek mi?"
+        },
+        {
+          "speaker": 0,
+          "text": "Eksik belgeniz yoksa kisa surer."
+        },
+        {
+          "speaker": 1,
+          "text": "Her seyimi hazirlamistim."
+        }
+      ]
+    }
+  ],
+  "missingVisaPacks": [
+    {
+      "lines": [
+        {
+          "speaker": 0,
+          "text": "Vizenizi goremiyorum."
+        },
+        {
+          "speaker": 1,
+          "text": "Bana bu kagitlari ayarlayan adam, pasaportumun bu sinir icin zaten vize yerine gectigini soylemisti!"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": 0,
+          "text": "Giris yapabilmeniz icin vizeniz eksik."
+        },
+        {
+          "speaker": 1,
+          "text": "Evraklarimi duzenleyen ofis baska bir belgeye ihtiyacim olmadigini soyledi. Sadece bununla gecebilirsin dediler!"
+        }
+      ]
+    }
+  ],
+  "fakeVisaPacks": [
+    {
+      "lines": [
+        {
+          "speaker": 0,
+          "text": "Bu vizede bir gariplik var gibi."
+        },
+        {
+          "speaker": 1,
+          "text": "Nasil yani, muhur sahte mi? Sinirdaki o araci bana bunun devlet onayli oldugunu soylemisti!"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": 0,
+          "text": "Bu vizenin sahte oldugu anlasiliyor."
+        },
+        {
+          "speaker": 1,
+          "text": "Olamaz... Bu vize icin o adama bir servet odedim. Sorunsuz gecebilecegimi garanti etmisti!"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": 0,
+          "text": "Sistemde boyle bir vize kaydi bulunmuyor."
+        },
+        {
+          "speaker": 1,
+          "text": "Istasyondaki herif beni dolandirdi mi yani? Resmi acente oldugunu soyleyip bu kagidi verdi bana."
+        }
+      ]
+    }
+  ],
+  "wrongNamePacks": [
+    {
+      "lines": [
+        {
+          "speaker": 0,
+          "text": "Pasaportunuzdaki isimle sistemdeki eslesmiyor."
+        },
+        {
+          "speaker": 1,
+          "text": "Kimlik basimindaki o herif harfleri duzelttigini soylemisti! Acelem oldugu icin kontrol edemedim."
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": 0,
+          "text": "Isim kayitlarinda buyuk bir uyumsuzluk var."
+        },
+        {
+          "speaker": 1,
+          "text": "Belgeleri hazirlayan adam 'Sinirda kimse ismin detayina bakmaz, bu evrak seni iceri sokar' demisti..."
+        }
+      ]
+    }
+  ],
+  "wrongCountryPacks": [
+    {
+      "lines": [
+        {
+          "speaker": 0,
+          "text": "Pasaportunuzda baska bir ulke yaziyor."
+        },
+        {
+          "speaker": 1,
+          "text": "Bana bu pasaportu veren sebeke, buranin kurallarina en uygun uyrugun bu olduğunu soylemisti. Yanlis mi yazmislar?"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": 0,
+          "text": "Bu ulkenin pasaportu sahte duruyor."
+        },
+        {
+          "speaker": 1,
+          "text": "Pasaportu aldigim kisi oradaki amblemin yeni kurallara gore basildigini soylemisti. Beni oyuna mi getirdi?"
+        }
+      ]
+    }
+  ],
+  "expiredPassportPacks": [
+    {
+      "lines": [
+        {
+          "speaker": 0,
+          "text": "Pasaportunuzun gecerlilik suresi dolmus."
+        },
+        {
+          "speaker": 1,
+          "text": "Tarih isini hallettigini soylemisti o herif! Bana yeni basim pasaport diye satti bunu..."
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": 0,
+          "text": "Bu pasaportun suresi gecmis."
+        },
+        {
+          "speaker": 1,
+          "text": "Evraklarimi yeniledigini iddia eden o herif beni kandirmis! 'Sistemde guncel gorunecek' demisti."
+        }
+      ]
+    }
+  ],
+  "missingVisaAnswers": [
+    "Vize almam gerektigini bilmiyordum.",
+    "Vize evde kalmis olabilir...",
+    "Hemen halledebilirim aslinda."
+  ],
+  "fakeVisaAnswers": [
+    "O vize tamamen gercektir!",
+    "Nereden anladiniz sahte oldugunu?",
+    "Benim bir sucum yok, acentenin hatasi!"
+  ],
+  "wrongNameAnswers": [
+    "Ismimi yeni degistirdim, sisteme dusmemis olabilir.",
+    "Kuzenimin pasaportunu almisim yanlislikla...",
+    "Nasil yani? O benim pasaportum."
+  ],
+  "wrongCountryAnswers": [
+    "Cift vatandasim, digerini vermisim.",
+    "Sinirlari karistirmis olabilirim.",
+    "O benim ulkem degil miymis?"
+  ],
+  "everythingOkAnswers": [
+    "Her seyim tam, lutfen kontrol edin.",
+    "Butun belgelerim eksiksiz.",
+    "Evraklarimi verdim zaten, sorun nedir?"
+  ]
+}
